@@ -594,7 +594,7 @@ const isGitHub = window.location.hostname.includes('github.io');
 
 // Ruta dinámica para local y GitHub Pages
 const BASE_PATH = isGitHub
-    ? '/game-fps/assets/models/gltf/'
+    ? '/3js-interactivos/assets/models/gltf/'
     : './assets/models/gltf/';
 
 // Crear loader
